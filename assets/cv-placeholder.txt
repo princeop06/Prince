@@ -1,0 +1,4 @@
+Prince — CV placeholder
+
+This file is a temporary download placeholder, not a curriculum vitae.
+Replace it with your final CV PDF and update the download link in index.html.
